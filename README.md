@@ -22,5 +22,5 @@ This project focuses on analyzing customer shopping behaviour to uncover purchas
 
 ### 🖼️ Dashboard Preview
 
-![Customer Shopping Behaviour Dashboard](https://github.com/curious-arin/Customer-Shopping-Behaviour-Dashboard/blob/main/powerbi/dashboard.jpg)
+![Customer Shopping Behaviour Dashboard](https://github.com/explorer-arin/Customer-Shopping-Behaviour-Dashboard/blob/main/powerbi/dashboard.jpg)
 
